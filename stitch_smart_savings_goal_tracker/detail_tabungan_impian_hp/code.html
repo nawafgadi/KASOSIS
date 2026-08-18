@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Smartphone Impian - Saving Goal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#cce5ff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#00210c",
+                        "primary": "#006d37",
+                        "on-primary-container": "#005027",
+                        "tertiary": "#b4271d",
+                        "background": "#f7f9fb",
+                        "on-surface-variant": "#3d4a3e",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#bbcbbb",
+                        "surface": "#f7f9fb",
+                        "on-secondary-fixed": "#001d31",
+                        "outline": "#6c7b6d",
+                        "surface-variant": "#e0e3e5",
+                        "inverse-surface": "#2d3133",
+                        "surface-container": "#eceef0",
+                        "secondary-fixed-dim": "#92ccff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "secondary": "#006397",
+                        "on-tertiary-fixed-variant": "#910807",
+                        "secondary-container": "#5cb8fd",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#8e0505",
+                        "on-background": "#191c1e",
+                        "surface-tint": "#006d37",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e6e8ea",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#00476e",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-bright": "#f7f9fb",
+                        "on-primary-fixed-variant": "#005228",
+                        "on-secondary-fixed-variant": "#004b73",
+                        "on-tertiary-fixed": "#410000",
+                        "tertiary-container": "#ff9687",
+                        "primary-fixed-dim": "#4ae183",
+                        "primary-container": "#2ecc71",
+                        "surface-container-low": "#f2f4f6",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#4ae183",
+                        "surface-dim": "#d8dadc",
+                        "primary-fixed": "#6bfe9c",
+                        "tertiary-fixed": "#ffdad5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "xl": "40px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "numeric-data": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "numeric-data": ["18px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-lg pb-24 md:pb-0">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 w-full">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-surface-variant/50 transition-colors active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<div class="font-headline-lg-mobile text-primary font-bold">WealthWise</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-surface-variant/50 transition-colors active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined text-2xl">more_vert</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-20 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto space-y-lg pb-12">
+<!-- Grid Container -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Left Column: Visual & Goal Status (Spans 12 on mobile, 7 on desktop) -->
+<div class="md:col-span-7 space-y-lg">
+<!-- Goal Image Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/30 shadow-[0px_4px_20px_rgba(0,0,0,0.04)] overflow-hidden relative group">
+<div class="aspect-[16/9] w-full relative">
+<img alt="Smartphone Impian" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJWcjL0R-bN6SrjA3485Wv8tzoqKKCTu3F5Pe0VC8MrjGgQ0CHQT5YA0A7Ai25egoGhDKHTVILX830bHc0VuHt1ZVKlMKmIGXfHtoSK6O9IzQ_CmZH_LXq8s0InB_6eCiBJn588QNfTSo8C0E4-qNe54LUXNRxicaDTOdh9O1YD0iz7jPmUToxoeYr5hUILqCofbvl0036ss9oYT_DuTR2CsmwvnCkuDoThHIWNM56btutmgywUDYs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<div class="absolute bottom-md left-md right-md text-on-primary">
+<span class="inline-block px-3 py-1 bg-primary/80 backdrop-blur-sm rounded-full font-label-caps text-label-caps text-on-primary mb-2">SAVINGS GOAL</span>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-on-primary shadow-sm">Smartphone Impian</h1>
+</div>
+</div>
+</div>
+<!-- Progress & Countdown Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/30 shadow-[0px_4px_20px_rgba(0,0,0,0.04)] p-md md:p-lg space-y-md">
+<!-- Target vs Saved -->
+<div>
+<div class="flex justify-between items-end mb-sm">
+<div>
+<p class="text-on-surface-variant font-body-sm mb-xs">Terkumpul</p>
+<p class="font-numeric-data text-numeric-data text-primary text-2xl">Rp 8.000.000</p>
+</div>
+<div class="text-right">
+<p class="text-on-surface-variant font-body-sm mb-xs">Target</p>
+<p class="font-numeric-data text-numeric-data text-on-surface">Rp 15.000.000</p>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="h-3 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full relative" style="width: 53.33%;">
+<div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/20"></div>
+</div>
+</div>
+<div class="flex justify-between items-center mt-sm">
+<span class="font-label-caps text-label-caps text-on-surface-variant">53% TERCAPAI</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Rp 7.000.000 LAGI</span>
+</div>
+</div>
+<!-- Countdown Highlight -->
+<div class="flex items-center justify-between p-md bg-secondary-fixed/30 rounded-lg border border-secondary-fixed border-dashed">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-xl">event_upcoming</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">12 Hari Lagi</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Menuju Target Waktu!</p>
+</div>
+</div>
+<div class="text-right hidden sm:block">
+<span class="material-symbols-outlined text-secondary text-3xl opacity-50">hourglass_top</span>
+</div>
+</div>
+<!-- Motivation Quote -->
+<div class="p-md bg-surface-container rounded-lg relative overflow-hidden">
+<span class="material-symbols-outlined absolute -right-4 -top-4 text-6xl text-primary/10 rotate-12">format_quote</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic relative z-10">
+                            "Setiap Rupiah membawamu lebih dekat ke gadget impianmu. Tetap semangat menabung!"
+                        </p>
+</div>
+<!-- Add Savings Action -->
+<button class="w-full h-12 bg-primary-container text-on-primary-container rounded-lg font-title-md text-title-md flex items-center justify-center gap-sm hover:opacity-90 active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+                        Tambah Tabungan
+                    </button>
+</div>
+</div>
+<!-- Right Column: History (Spans 12 on mobile, 5 on desktop) -->
+<div class="md:col-span-5">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/30 shadow-[0px_4px_20px_rgba(0,0,0,0.04)] p-md md:p-lg h-full">
+<div class="flex items-center justify-between mb-lg">
+<h2 class="font-title-md text-title-md text-on-surface">Riwayat Menabung</h2>
+<button class="text-secondary font-label-caps text-label-caps hover:underline">LIHAT SEMUA</button>
+</div>
+<div class="space-y-md relative">
+<!-- Connecting Line -->
+<div class="absolute left-[19px] top-4 bottom-4 w-px bg-surface-variant z-0 hidden sm:block"></div>
+<!-- History Items -->
+<div class="flex items-start gap-md relative z-10 group cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0 border-2 border-surface-container-lowest group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary text-xl">savings</span>
+</div>
+<div class="flex-1 pb-md border-b border-surface-variant">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-body-lg text-body-lg text-on-surface font-medium">Transfer Masuk</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Otomatis - Gaji Bulanan</p>
+</div>
+<div class="text-right">
+<p class="font-numeric-data text-numeric-data text-primary">+ Rp 1.500.000</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hari ini</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-md relative z-10 group cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0 border-2 border-surface-container-lowest group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary text-xl">wallet</span>
+</div>
+<div class="flex-1 pb-md border-b border-surface-variant">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-body-lg text-body-lg text-on-surface font-medium">Setoran Manual</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sisa uang jajan</p>
+</div>
+<div class="text-right">
+<p class="font-numeric-data text-numeric-data text-primary">+ Rp 500.000</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">3 Hari lalu</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-md relative z-10 group cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0 border-2 border-surface-container-lowest group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary text-xl">savings</span>
+</div>
+<div class="flex-1 pb-md border-b border-surface-variant">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-body-lg text-body-lg text-on-surface font-medium">Transfer Masuk</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Otomatis - Gaji Bulanan</p>
+</div>
+<div class="text-right">
+<p class="font-numeric-data text-numeric-data text-primary">+ Rp 1.500.000</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bulan lalu</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-md relative z-10 group cursor-pointer opacity-70">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center shrink-0 border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-tertiary text-xl">money_off</span>
+</div>
+<div class="flex-1 pb-md border-b border-transparent">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-body-lg text-body-lg text-on-surface font-medium">Penarikan</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kebutuhan mendesak</p>
+</div>
+<div class="text-right">
+<p class="font-numeric-data text-numeric-data text-tertiary">- Rp 300.000</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">2 Bulan lalu</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) - Suppressed as this is a detail/task-focused page -->
+<!-- The prompt explicitly states: "Task-Focused: Any sub-page featuring a 'Close' or 'Back' action that implies a temporary departure from the main navigation flow MUST exclude the navigation shell." -->
+</body></html>
